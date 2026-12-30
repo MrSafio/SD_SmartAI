@@ -1,0 +1,54 @@
+{
+    "ConfigVersion": 22,
+    "ID": 201,
+    "Type": 1,
+    "Title": "Hire SD Tactical Bodyguard (30 Min) - 25,000 Hryvnia",
+    "Descriptions": [
+        "Hire a Tactical Bodyguard equipped with M4A1 (30Rnd), FNX45 sidearm, tactical smoke, and Plate Carrier for 30 minutes. Cost: 25,000 Hryvnia (deducted immediately from inventory).",
+        "Make sure you have 25,000 Hryvnia in your inventory before accepting. Your bodyguard uses SD SmartAI tactics to protect you.",
+        "Your 30-minute SD Tactical Bodyguard contract has ended."
+    ],
+    "ObjectiveText": "SD Tactical Bodyguard contract active (30 Minutes).",
+    "FollowUpQuest": -1,
+    "Repeatable": 1,
+    "IsDailyQuest": 0,
+    "IsWeeklyQuest": 0,
+    "CancelQuestOnPlayerDeath": 1,
+    "Autocomplete": 1,
+    "IsGroupQuest": 0,
+    "ObjectSetFileName": "",
+    "QuestItems": [],
+    "Rewards": [],
+    "NeedToSelectReward": 0,
+    "RandomReward": 0,
+    "RandomRewardAmount": -1,
+    "RewardsForGroupOwnerOnly": 1,
+    "RewardBehavior": 0,
+    "QuestGiverIDs": [
+        2
+    ],
+    "QuestTurnInIDs": [
+        2
+    ],
+    "IsAchievement": 0,
+    "Objectives": [
+        {
+            "ConfigVersion": 28,
+            "ID": 201,
+            "ObjectiveType": 9
+        }
+    ],
+    "QuestColor": -930200403,
+    "ReputationReward": 0,
+    "ReputationRequirement": -1,
+    "PreQuestIDs": [],
+    "RequiredFaction": "",
+    "FactionReward": "",
+    "PlayerNeedQuestItems": 0,
+    "DeleteQuestItems": 0,
+    "SequentialObjectives": 0,
+    "FactionReputationRequirements": {},
+    "FactionReputationRewards": {},
+    "SuppressQuestLogOnCompetion": 0,
+    "Active": 1
+}
