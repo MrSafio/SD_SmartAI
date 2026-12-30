@@ -1,0 +1,193 @@
+{
+  "ClassName": "",
+  "Include": "",
+  "Chance": 1.0,
+  "Quantity": { "Min": 0.0, "Max": 0.0 },
+  "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+  "InventoryAttachments": [
+    {
+      "SlotName": "Body",
+      "Items": [
+        {
+          "ClassName": "GorkaEJacket_Flat",
+          "Include": "",
+          "Chance": 1.0,
+          "Quantity": { "Min": 0.0, "Max": 0.0 },
+          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+          "InventoryAttachments": [],
+          "InventoryCargo": [
+            { "ClassName": "BandageDressing", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "BandageDressing", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "Mag_FNX45_15Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }
+          ],
+          "ConstructionPartsBuilt": [],
+          "Sets": []
+        }
+      ]
+    },
+    {
+      "SlotName": "Legs",
+      "Items": [
+        {
+          "ClassName": "CargoPants_Black",
+          "Include": "",
+          "Chance": 1.0,
+          "Quantity": { "Min": 0.0, "Max": 0.0 },
+          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+          "InventoryAttachments": [],
+          "InventoryCargo": [
+            { "ClassName": "Mag_STANAG_30Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "Mag_STANAG_30Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }
+          ],
+          "ConstructionPartsBuilt": [],
+          "Sets": []
+        }
+      ]
+    },
+    {
+      "SlotName": "Feet",
+      "Items": [{ "ClassName": "MilitaryBoots_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+    },
+    {
+      "SlotName": "Gloves",
+      "Items": [{ "ClassName": "TacticalGloves_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+    },
+    {
+      "SlotName": "Headgear",
+      "Items": [{ "ClassName": "BallisticHelmet_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+    },
+    {
+      "SlotName": "Mask",
+      "Items": [{ "ClassName": "BalaclavaMask_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+    },
+    {
+      "SlotName": "Eyewear",
+      "Items": [{ "ClassName": "TacticalGoggles", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+    },
+    {
+      "SlotName": "Vest",
+      "Items": [
+        {
+          "ClassName": "PlateCarrierVest_Black",
+          "Include": "",
+          "Chance": 1.0,
+          "Quantity": { "Min": 0.0, "Max": 0.0 },
+          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+          "InventoryAttachments": [
+            {
+              "SlotName": "VestPouch",
+              "Items": [
+                {
+                  "ClassName": "PlateCarrierPouches_Black",
+                  "Include": "",
+                  "Chance": 1.0,
+                  "Quantity": { "Min": 0.0, "Max": 0.0 },
+                  "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+                  "InventoryAttachments": [],
+                  "InventoryCargo": [
+                    { "ClassName": "Mag_STANAG_60Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+                    { "ClassName": "Mag_STANAG_60Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }
+                  ],
+                  "ConstructionPartsBuilt": [],
+                  "Sets": []
+                }
+              ]
+            },
+            {
+              "SlotName": "VestHolster",
+              "Items": [
+                {
+                  "ClassName": "PlateCarrierHolster_Black",
+                  "Include": "",
+                  "Chance": 1.0,
+                  "Quantity": { "Min": 0.0, "Max": 0.0 },
+                  "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+                  "InventoryAttachments": [
+                    {
+                      "SlotName": "Pistol",
+                      "Items": [
+                        {
+                          "ClassName": "FNX45",
+                          "Include": "",
+                          "Chance": 1.0,
+                          "Quantity": { "Min": 0.0, "Max": 0.0 },
+                          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+                          "InventoryAttachments": [
+                            { "SlotName": "magazine", "Items": [{ "ClassName": "Mag_FNX45_15Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] }
+                          ],
+                          "InventoryCargo": [],
+                          "ConstructionPartsBuilt": [],
+                          "Sets": []
+                        }
+                      ]
+                    }
+                  ],
+                  "InventoryCargo": [],
+                  "ConstructionPartsBuilt": [],
+                  "Sets": []
+                }
+              ]
+            },
+            {
+              "SlotName": "VestGrenadeA",
+              "Items": [{ "ClassName": "M18SmokeGrenade_White", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+            },
+            {
+              "SlotName": "VestGrenadeB",
+              "Items": [{ "ClassName": "RGD5Grenade", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }]
+            }
+          ],
+          "InventoryCargo": [],
+          "ConstructionPartsBuilt": [],
+          "Sets": []
+        }
+      ]
+    },
+    {
+      "SlotName": "Back",
+      "Items": [
+        {
+          "ClassName": "AliceBag_Black",
+          "Include": "",
+          "Chance": 1.0,
+          "Quantity": { "Min": 0.0, "Max": 0.0 },
+          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+          "InventoryAttachments": [],
+          "InventoryCargo": [
+            { "ClassName": "BandageDressing", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "Mag_STANAG_60Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "Ammo_556x45", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] },
+            { "ClassName": "Ammo_556x45", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }
+          ],
+          "ConstructionPartsBuilt": [],
+          "Sets": []
+        }
+      ]
+    },
+    {
+      "SlotName": "Hands",
+      "Items": [
+        {
+          "ClassName": "M4A1",
+          "Include": "",
+          "Chance": 1.0,
+          "Quantity": { "Min": 0.0, "Max": 0.0 },
+          "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }],
+          "InventoryAttachments": [
+            { "SlotName": "weaponHandguardM4", "Items": [{ "ClassName": "M4_RISHndgrd_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] },
+            { "SlotName": "weaponButtstockM4", "Items": [{ "ClassName": "M4_MPBttstck_Black", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] },
+            { "SlotName": "weaponOptics", "Items": [{ "ClassName": "ACOGOptic_6x", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] },
+            { "SlotName": "weaponMuzzleM4", "Items": [{ "ClassName": "M4_Suppressor", "Include": "", "Chance": 1.0, "Quantity": { "Min": 0.0, "Max": 0.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] },
+            { "SlotName": "magazine", "Items": [{ "ClassName": "Mag_STANAG_60Rnd", "Include": "", "Chance": 1.0, "Quantity": { "Min": 1.0, "Max": 1.0 }, "Health": [{ "Min": 1.0, "Max": 1.0, "Zone": "" }], "InventoryAttachments": [], "InventoryCargo": [], "ConstructionPartsBuilt": [], "Sets": [] }] }
+          ],
+          "InventoryCargo": [],
+          "ConstructionPartsBuilt": [],
+          "Sets": []
+        }
+      ]
+    }
+  ],
+  "InventoryCargo": [],
+  "ConstructionPartsBuilt": [],
+  "Sets": []
+}
