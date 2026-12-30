@@ -1,0 +1,20 @@
+{
+    "ConfigVersion": 28,
+    "ID": 202,
+    "ObjectiveType": 9,
+    "ObjectiveText": "SD Elite Bodyguard active (1 Hour contract).",
+    "TimeLimit": 3600,
+    "Active": 1,
+    "Position": [
+        -5000.0,
+        0.0,
+        -5000.0
+    ],
+    "MaxDistance": 25.0,
+    "MarkerName": "",
+    "ShowDistance": 0,
+    "CanLootAI": 0,
+    "NPCLoadoutFile": "SD_BodyguardEliteLoadout",
+    "NPCClassName": "eAI_SurvivorM_Denis",
+    "NPCName": "SD Elite Bodyguard (1h)"
+}
