@@ -1,0 +1,20 @@
+{
+    "ConfigVersion": 28,
+    "ID": 201,
+    "ObjectiveType": 9,
+    "ObjectiveText": "SD Tactical Bodyguard active (30 Minutes contract).",
+    "TimeLimit": 1800,
+    "Active": 1,
+    "Position": [
+        -5000.0,
+        0.0,
+        -5000.0
+    ],
+    "MaxDistance": 25.0,
+    "MarkerName": "",
+    "ShowDistance": 0,
+    "CanLootAI": 0,
+    "NPCLoadoutFile": "SD_BodyguardLoadout",
+    "NPCClassName": "eAI_SurvivorM_Mirek",
+    "NPCName": "SD Tactical Bodyguard (30m)"
+}
